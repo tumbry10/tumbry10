@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="520" viewBox="0 0 1600 520" role="img" aria-labelledby="title desc">
+  <title id="title">Nyasha Nallen Tumba — Full-Stack Software Engineer</title>
+  <desc id="desc">A dark navy and teal developer portfolio banner featuring software engineering, cloud, database, and code motifs.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#071521"/><stop offset=".55" stop-color="#0B1C2A"/><stop offset="1" stop-color="#102D3C"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#00D1C1"/><stop offset="1" stop-color="#168BCE"/></linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#102C3D"/><stop offset="1" stop-color="#07131E"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="12" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1600" height="520" rx="24" fill="url(#bg)"/>
+  <path d="M0 400 C250 300 390 540 700 410 S1120 300 1600 390" fill="none" stroke="#087D8D" stroke-width="2" opacity=".35"/>
+  <path d="M0 430 C270 330 420 555 730 435 S1160 340 1600 420" fill="none" stroke="url(#accent)" stroke-width="3" opacity=".7"/>
+  <path d="M0 455 C270 355 440 575 760 455 S1180 365 1600 445" fill="none" stroke="#0C7FA0" stroke-width="1" opacity=".5"/>
+  <g opacity=".18" fill="#2DD4BF"><circle cx="1120" cy="70" r="3"/><circle cx="1150" cy="70" r="3"/><circle cx="1180" cy="70" r="3"/><circle cx="1210" cy="70" r="3"/><circle cx="1240" cy="70" r="3"/><circle cx="1120" cy="100" r="3"/><circle cx="1150" cy="100" r="3"/><circle cx="1180" cy="100" r="3"/><circle cx="1210" cy="100" r="3"/><circle cx="1240" cy="100" r="3"/></g>
+  <rect x="72" y="126" width="7" height="224" rx="3.5" fill="url(#accent)"/>
+  <text x="112" y="205" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="57" font-weight="750" letter-spacing="1.5">NYASHA NALLEN TUMBA</text>
+  <text x="115" y="270" fill="#23C9C1" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="34" font-weight="650" letter-spacing="5">FULL-STACK SOFTWARE ENGINEER</text>
+  <text x="116" y="328" fill="#D8E4EC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="21" font-weight="600" letter-spacing="3">PYTHON  •  DJANGO  •  LARAVEL  •  CLOUD APPLICATIONS</text>
+  <g transform="translate(1030 112)">
+    <rect width="475" height="280" rx="20" fill="url(#panel)" stroke="#1C7890" stroke-width="2"/>
+    <rect x="18" y="18" width="439" height="30" rx="8" fill="#102F40"/>
+    <circle cx="38" cy="33" r="5" fill="#FB7185"/><circle cx="57" cy="33" r="5" fill="#FBBF24"/><circle cx="76" cy="33" r="5" fill="#34D399"/>
+    <text x="28" y="91" fill="#5EEAD4" font-family="monospace" font-size="20">class</text><text x="91" y="91" fill="#E2E8F0" font-family="monospace" font-size="20">SoftwareEngineer:</text>
+    <text x="49" y="128" fill="#93C5FD" font-family="monospace" font-size="18">def</text><text x="88" y="128" fill="#F8FAFC" font-family="monospace" font-size="18"> build_solutions(self):</text>
+    <text x="72" y="165" fill="#A7F3D0" font-family="monospace" font-size="18">return</text><text x="145" y="165" fill="#FDE68A" font-family="monospace" font-size="18"> "ideas into impact"</text>
+    <path d="M30 205H445" stroke="#1D5365" stroke-width="1"/>
+    <g transform="translate(36 226)" fill="none" stroke="url(#accent)" stroke-width="3" filter="url(#glow)">
+      <path d="M0 12h38M19 0v24M11 5l8-5 8 5M11 19l8 5 8-5"/>
+      <ellipse cx="120" cy="4" rx="23" ry="8"/><path d="M97 4v22c0 10 46 10 46 0V4M97 15c0 10 46 10 46 0"/>
+      <path d="M222 24c-12 0-18-7-18-15 0-8 7-14 16-14 4-10 14-15 25-12 8 2 13 8 14 16 10 0 17 6 17 14 0 7-6 11-15 11z"/>
+    </g>
+  </g>
+  <text x="1510" y="485" fill="#7CA4B5" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" text-anchor="end" letter-spacing="2">BUILD • INTEGRATE • AUTOMATE</text>
+</svg>
