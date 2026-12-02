@@ -52,12 +52,14 @@ A selection of the technologies I work with:
 
 <p>
   <img src="https://cdn.simpleicons.org/mysql/4479A1" height="36" alt="MySQL" title="MySQL" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" height="36" alt="PostgreSQL" title="PostgreSQL" />
 </p>
 
 ### Cloud, DevOps & Tools
 
 <p>
-  <img src="https://cdn.simpleicons.org/amazonaws/232F3E" height="36" alt="AWS" title="AWS" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" height="36" alt="AWS" title="AWS" />
   &nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/docker/2496ED" height="36" alt="Docker" title="Docker" />
   &nbsp;&nbsp;
@@ -65,7 +67,7 @@ A selection of the technologies I work with:
   &nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/github/181717" height="36" alt="GitHub" title="GitHub" />
   &nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/visualstudiocode/007ACC" height="36" alt="Visual Studio Code" title="Visual Studio Code" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" height="36" alt="Visual Studio Code" title="Visual Studio Code" />
 </p>
 
 ---
