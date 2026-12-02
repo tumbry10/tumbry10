@@ -8,7 +8,7 @@
 
 I build practical web applications that solve operational and business problems — from internal management systems to customer-facing platforms.
 
-I'm a Computer Science graduate currently working as an **ICT Technician / Systems Support Technician at Reformed Church University**, supporting institutional systems, users, and technology operations.
+I'm a Computer Science graduate currently working as an **Full-Stack Software Developer at Reformed Church University**, supporting institutional systems, users, and technology operations.
 
 - 💻 Backend-focused developer working primarily with **Python, Django, PHP, and Laravel**
 - 🧩 Interested in business systems, workflow automation, APIs, and system integration
