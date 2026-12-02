@@ -59,7 +59,7 @@ A selection of the technologies I work with:
 ### Cloud, DevOps & Tools
 
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" height="36" alt="AWS" title="AWS" />
+  <img src="assets/aws-mark.svg" height="36" alt="AWS" title="AWS" />
   &nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/docker/2496ED" height="36" alt="Docker" title="Docker" />
   &nbsp;&nbsp;
