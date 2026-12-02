@@ -4,7 +4,7 @@
 
 I build practical web applications that solve operational and business problems — from internal management systems to customer-facing platforms.
 
-I'm a Computer Science graduate currently working as an **Full-Stack Software Developer at Reformed Church University**, where I design, develop & support institutional systems, users, and technology operations.
+I'm a Computer Science graduate currently working as a **Full-Stack Software Developer at Reformed Church University**, where I design, develop, and support institutional systems, users, and technology operations.
 
 - 💻 Backend-focused developer working primarily with **Python, Django, PHP, and Laravel**
 - 🧩 Interested in business systems, workflow automation, APIs, and system integration
@@ -68,23 +68,23 @@ A selection of the technologies I work with:
 
 ## 🚀 Selected Projects
 
-A selection of business platforms, management systems, and engineering projects I'm building or have worked on. Some are private business applications, so their source code is not publicly available.
+A selection of business platforms, management systems, and engineering projects I've built or am developing. Some are private business applications, so their source code is not publicly available.
 
 ### Business & Commercial Platforms
 
-| Project | What it does | Status |
+| Project | Description | Access |
 |---|---|---|
-| **CargoDesk** | Internal shipping and logistics management platform for Vipta Global, connected to its customer-facing website. | Private |
-| **Vipta Global Website** | Customer-facing website for a USA-to-Zimbabwe shipping business, integrated with CargoDesk. | Business project |
-| **Vipta Foods Website** | Digital platform for a food business. | Business project |
+| **CargoDesk** | Internal shipping and logistics management platform for Vipta Global, integrated with its customer-facing website. | Private |
+| **Vipta Global** | Customer-facing website for a USA-to-Zimbabwe shipping business. | [Visit Website](https://viptaglobal.com) |
+| **Vipta Foods** | Digital platform for a food business. | [Visit Website](https://viptafoods.com) |
+| **CosmoTrack** | Cosmetics inventory and business management system for product, stock, and sales operations. | Private |
 
 ### Management & Enterprise Systems
 
-| Project | What it does | Core technologies |
+| Project | Description | Core technologies |
 |---|---|---|
 | **CampusHub** | Marketplace and service hub for Zimbabwean tertiary institutions, connecting campus communities with vendors and service providers. | Django, MySQL |
 | **ZIM High School ERP** | School management platform covering student records, academics, examinations, fees, and reporting. | Django, MySQL, Bootstrap |
-| **CosmoTrack** | Cosmetics inventory and business management system, designed to support product and stock operations. | Django, MySQL |
 
 ### Engineering & Exploration
 
@@ -94,7 +94,7 @@ A selection of business platforms, management systems, and engineering projects 
 | **StockSense** | Predictive stock intelligence and inventory insights. |
 | **ParcelFlow** | Parcel and logistics management engineering project. |
 
-*Project availability and implementation stages vary. Private projects are not linked to public source repositories.*
+*Project access and development stages vary. Private projects are not linked to public source repositories.*
 
 ---
 
